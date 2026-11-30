@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PSS Clinique — Guide Praticien &amp; Formation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- =========================================================
+       HEADER / TOPBAR
+  ========================================================== -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand-column">
+        <a href="#troubles" class="brand-link" data-nav="troubles">
+          <div class="brand-icon-box" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+            </svg>
+          </div>
+          <div class="brand-texts">
+            <div class="brand-title-row">
+              <span class="brand-title">PSS <span class="brand-teal">Clinique</span></span>
+              <span class="brand-pill">Guide Praticien</span>
+            </div>
+            <span class="brand-subtitle">Psychological Support Service — Aide &amp; Orientation</span>
+          </div>
+        </a>
+
+        <div class="topbar-sub-actions">
+          <button type="button" id="btnEmergency" class="btn-urgence">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/>
+              <path d="M12 9v4"/><path d="M12 17h.01"/>
+            </svg>
+            <span>Réflexe Urgence</span>
+          </button>
+
+          <button type="button" id="themeToggle" class="btn-theme-fixed" aria-label="Changer de thème" title="Mode Clair / Mode Nuit">
+            <span id="themeEmoji">☀️</span>
+          </button>
+        </div>
+      </div>
+
+      <nav class="nav-pill-group" aria-label="Navigation principale">
+        <button type="button" class="nav-item active" data-tab="troubles">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/>
+          </svg>
+          <span>Troubles &amp; Pathologies</span>
+        </button>
+
+        <button type="button" class="nav-item" data-tab="prises-en-charge">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 2a2 2 0 0 0-2 2v5H4a2 2 0 0 0-2 2v2c0 1.1.9 2 2 2h5v5c0 1.1.9 2 2 2h2a2 2 0 0 0 2-2v-5h5a2 2 0 0 0 2-2v-2a2 2 0 0 0-2-2h-5V4a2 2 0 0 0-2-2h-2z"/>
+          </svg>
+          <span>Prises en Charge</span>
+        </button>
+
+        <button type="button" class="nav-item" data-tab="medicaments">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/>
+          </svg>
+          <span>Médicaments</span>
+        </button>
+
+        <button type="button" class="nav-item" data-tab="analyse">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/>
+          </svg>
+          <span>Analyse de Dossier</span>
+        </button>
+
+        <button type="button" class="nav-item" data-tab="formation">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>
+          </svg>
+          <span>Formation PSS</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-main">
+    <!-- =========================================================
+         ONGLET 1 : TROUBLES & PATHOLOGIES
+    ========================================================== -->
+    <section id="tab-troubles" class="tab-section active">
+      <div class="hero-panel">
+        <span class="hero-badge">Outil d'aide au repérage clinique</span>
+        <h1 class="hero-heading">Comprendre les troubles &amp; adapter notre soutien</h1>
+        <p class="hero-text">
+          Recherchez un <strong>symptôme</strong>, un <strong>comportement observé</strong> ou un <strong>mot-clé</strong> recueilli en entretien pour identifier les pistes cliniques et accéder aux protocoles de prise en charge adaptés.
+        </p>
+
+        <div class="search-field-wrap">
+          <svg class="search-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+          </svg>
+          <input
+            type="text"
+            id="searchInput"
+            class="search-field"
+            placeholder="Ex: insomnie, attaque de panique, flashback, impulsivité, tristesse, rituels, isolement"
+            autocomplete="off"
+          />
+          <button type="button" id="clearSearchBtn" class="search-reset hidden" title="Effacer">✕</button>
+        </div>
+
+        <div class="frequent-kw-bar">
+          <span class="frequent-kw-label">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#facc15" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+            </svg>
+            Mots-clés fréquents :
+          </span>
+          <div class="frequent-kw-chips">
+            <button type="button" class="kw-chip" data-kw="angoisse">Angoisse</button>
+            <button type="button" class="kw-chip" data-kw="insomnie">Insomnie</button>
+            <button type="button" class="kw-chip" data-kw="flashback">Flashback</button>
+            <button type="button" class="kw-chip" data-kw="tristesse">Tristesse</button>
+            <button type="button" class="kw-chip" data-kw="impulsivité">Impulsivité</button>
+            <button type="button" class="kw-chip" data-kw="rituels">Rituels</button>
+            <button type="button" class="kw-chip" data-kw="épuisement">Épuisement</button>
+            <button type="button" class="kw-chip" data-kw="dépendance">Dépendance</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="categories-toolbar">
+        <div class="categories-pills-compact" id="categoryPills"></div>
+        <div class="fiches-counter" id="resultsCounter"></div>
+      </div>
+
+      <div id="disordersContainer" class="disorders-wrapper"></div>
+
+      <div id="emptyState" class="empty-panel hidden">
+        <h3>Aucune fiche clinique ne correspond à votre recherche</h3>
+        <p>Essayez un autre mot-clé clinique ou réinitialisez les filtres.</p>
+        <button type="button" id="resetFiltersBtn" class="btn-solid-emerald">Afficher toutes les pathologies</button>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ONGLET 2 : PRISES EN CHARGE
+    ========================================================== -->
+    <section id="tab-prises-en-charge" class="tab-section">
+      <div class="care-banner">
+        <div>
+          <span class="hero-badge">🧭 Boîte à Outils &amp; Méthodologie</span>
+          <h1 class="hero-heading" style="margin-top:0.55rem;">Les Différentes Prises en Charge</h1>
+          <p class="hero-text" style="margin-bottom:0;">
+            En tant que praticien <strong>PSS</strong>, notre rôle se situe dans <mark class="hl-teal">l'accueil bienveillant, la stabilisation émotionnelle et l'orientation</mark>. Voici les grandes approches cliniques pour guider votre posture en entretien et comprendre les thérapies vers lesquelles orienter.
+          </p>
+        </div>
+
+        <div class="golden-card">
+          <div class="golden-title">🛡️ Règle d'Or PSS</div>
+          <p>
+            <strong>Protéger le secret médical</strong> de façon stricte et absolue afin d'offrir un <mark class="hl-amber">espace sécurisant</mark> où le citoyen peut déposer sa parole sans crainte ni jugement.
+          </p>
+        </div>
+      </div>
+
+      <div class="approaches-grid" id="careApproachesGrid">
+        <article class="approach-card" id="care-psp">
+          <div class="approach-head">
+            <div class="sq-icon sq-teal">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+            </div>
+            <span class="pill-tag pill-teal">Accueil &amp; Stabilisation</span>
+          </div>
+          <h3>1. Écoute Active &amp; Premiers Secours Psychologiques</h3>
+          <p class="approach-desc">Socle de toute intervention PSS pour apaiser la détresse immédiate et instaurer la confiance.</p>
+          <ul class="approach-ul">
+            <li><span class="ok-chk">✓</span><div><strong>Protéger le secret médical :</strong> Garantir la confidentialité pour offrir un espace sécurisant.</div></li>
+            <li><span class="ok-chk">✓</span><div><strong>Valider l'émotion :</strong> Reconnaître la souffrance sans juger ni poser de diagnostic médical.</div></li>
+            <li><span class="ok-chk">✓</span><div><strong>Reformuler avec calme :</strong> Clarifier le vécu émotionnel et restaurer un sentiment de sécurité.</div></li>
+          </ul>
+        </article>
+
+        <article class="approach-card" id="care-tcc">
+          <div class="approach-head">
+            <div class="sq-icon sq-blue">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+            </div>
+            <span class="pill-tag pill-blue">Pensées &amp; Comportements</span>
+          </div>
+          <h3>2. Thérapie Cognitivo-Comportementale (TCC)</h3>
+          <p class="approach-desc">Approche structurée ciblant les pensées automatiques négatives et les comportements d'évitement.</p>
+          <ul class="approach-ul">
+            <li><span class="ok-chk">✓</span><div><strong>Restructuration cognitive :</strong> Identifier les biais catastrophistes et ruminations.</div></li>
+            <li><span class="ok-chk">✓</span><div><strong>Exposition graduée :</strong> Affronter progressivement les situations redoutées.</div></li>
+            <li><span class="ok-chk">✓</span><div><strong>Activation comportementale :</strong> Réintroduire des activités positives au quotidien.</div></li>
+          </ul>
+        </article>
+
+        <article class="approach-card" id="care-ancrage">
+          <div class="approach-head">
+            <div class="sq-icon sq-emerald">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <span class="pill-tag pill-emerald">Corps &amp; Régulation</span>
+          </div>
+          <h3>3. Ancrage Sensoriel &amp; Régulation Physiologique</h3>
+          <p class="approach-desc">Techniques immédiates pour calmer le système nerveux lors d'une panique ou dissociation.</p>
+          <ul class="approach-ul">
+            <li><span class="ok-chk">✓</span><div><strong>Cohérence cardiaque :</strong> Respiration lente (5s inspiration / 5s expiration).</div></li>
+            <li><span class="ok-chk">✓</span><div><strong>Méthode 5-4-3-2-1 :</strong> Mobiliser les 5 sens pour revenir dans l'instant présent.</div></li>
+            <li><span class="ok-chk">✓</span><div><strong>Sortie de dissociation :</strong> Sentir ses pieds au sol, tenir un objet frais, boire de l'eau.</div></li>
+          </ul>
+        </article>
+
+        <article class="approach-card" id="care-emdr">
+          <div class="approach-head">
+            <div class="sq-icon sq-indigo">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <span class="pill-tag pill-indigo">Trauma &amp; Mémoire</span>
+          </div>
+          <h3>4. Stabilisation Trauma &amp; Approche EMDR</h3>
+          <p class="approach-desc">Prise en charge des souvenirs traumatiques déclenchant flashbacks, cauchemars et hypervigilance.</p>
+          <ul class="approach-ul">
+            <li><span class="ok-chk">✓</span><div><strong>Sécurité &amp; Lieu Sûr :</strong> Stabiliser émotionnellement avant tout travail traumatique.</div></li>
+            <li><span class="ok-chk">✓</span><div><strong>Respect du rythme :</strong> Ne jamais forcer le récit détaillé d'un choc à chaud.</div></li>
+            <li><span class="ok-chk">✓</span><div><strong>Relais spécialisé :</strong> Orienter vers un psychologue formé au psychotrauma.</div></li>
+          </ul>
+        </article>
+
+        <article class="approach-card" id="care-em">
+          <div class="approach-head">
+            <div class="sq-icon sq-orange">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/></svg>
+            </div>
+            <span class="pill-tag pill-orange">Changement &amp; Addictions</span>
+          </div>
+          <h3>5. Entretien Motivationnel (EM)</h3>
+          <p class="approach-desc">Style de conversation collaboratif visant à renforcer la motivation propre d'une personne vers le changement.</p>
+          <ul class="approach-ul">
+            <li><span class="ok-chk">✓</span><div><strong>Explorer l'ambivalence :</strong> Aider la personne à exprimer elle-même les avantages et inconvénients de sa situation.</div></li>
+            <li><span class="ok-chk">✓</span><div><strong>Rouler avec la résistance :</strong> Ne jamais argumenter frontalement ; accompagner avec empathie.</div></li>
+            <li><span class="ok-chk">✓</span><div><strong>Soutenir le sentiment d'efficacité :</strong> Valoriser les réussites passées et la liberté de choix.</div></li>
+          </ul>
+        </article>
+
+        <article class="approach-card" id="care-tcd">
+          <div class="approach-head">
+            <div class="sq-icon sq-purple">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg>
+            </div>
+            <span class="pill-tag pill-purple">Régulation Émotionnelle • Borderline</span>
+          </div>
+          <h3>6. Thérapie Comportementale Dialectique (TCD)</h3>
+          <p class="approach-desc">Approche combinant l'acceptation des émotions et des compétences concrètes de tolérance à la détresse.</p>
+          <ul class="approach-ul">
+            <li><span class="ok-chk">✓</span><div><strong>Équilibre Acceptation / Changement :</strong> Accepter la personne tout en développant de nouveaux comportements.</div></li>
+            <li><span class="ok-chk">✓</span><div><strong>Pleine conscience :</strong> Observer ses émotions comme des vagues sans agir impulsivement.</div></li>
+            <li><span class="ok-chk">✓</span><div><strong>Efficacité interpersonnelle :</strong> Formuler ses besoins et poser des limites saines.</div></li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="outdoor-panel">
+        <span class="pill-tag pill-emerald">Option Prise en Charge</span>
+        <h2>Thérapie en Extérieur (Lieux &amp; Activités)</h2>
+        <p class="outdoor-sub">
+          Possible dans un lieu calme et adapté afin de favoriser l'apaisement lorsque le bureau fermé génère de l'oppression — dans le respect strict du secret médical et des règles du pôle.
+        </p>
+
+        <div class="outdoor-grid">
+          <div class="outdoor-box">
+            <h3>📍 Idées de lieux</h3>
+            <ul>
+              <li><strong>Parcs arborés &amp; jardins publics calmes :</strong> Bancs isolés à l'ombre, allées paisibles loin de l'agitation.</li>
+              <li><strong>Bord de mer, plage calme ou lac :</strong> Environnement naturel apaisant favorisant la respiration.</li>
+              <li><strong>Sentiers naturels / points de vue :</strong> Espace ouvert propice au recul et à l'apaisement.</li>
+              <li><strong>Jardin ou cour calme de l'hôpital :</strong> Cadre discret à proximité immédiate des soins.</li>
+            </ul>
+          </div>
+
+          <div class="outdoor-box">
+            <h3>🎯 Idées d'activités</h3>
+            <ul>
+              <li><strong>Marche côte à côte :</strong> Allège la tension du face-à-face et facilite la parole.</li>
+              <li><strong>Ancrage sensoriel en nature :</strong> Observer les repères visuels, les sons ou le vent pour sortir de l'angoisse.</li>
+              <li><strong>Respiration synchronisée sur la marche :</strong> Caler le souffle sur le rythme des pas.</li>
+              <li><strong>Pause assise d'observation :</strong> Moment calme pour réguler une surcharge émotionnelle.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="grades-footer-panel">
+        <h2>Guide d'Orientation : Grades du Pôle PSS</h2>
+        <p class="grades-footer-sub">Répartition des rôles au sein du pôle et numéros nationaux de prévention.</p>
+
+        <div class="grades-grid-3">
+          <div class="grade-card-item g-blue">
+            <div class="sq-icon sq-blue">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <h3>Aide-Psychologue</h3>
+            <span class="g-role-txt">Nouveaux / Manque de pratique</span>
+            <p>
+              Généralement les <strong>nouveaux praticiens</strong> ou ceux en <strong>manque de pratique</strong>. Assurent le premier accueil, l'écoute bienveillante et s'appuient sur les psychologues et psychiatres.
+            </p>
+          </div>
+
+          <div class="grade-card-item g-purple">
+            <div class="sq-icon sq-purple">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <h3>Psychologue</h3>
+            <span class="g-role-txt">Validé au sein du pôle • Praticien de confiance</span>
+            <p>
+              Ceux <strong>validés au sein du pôle</strong>, praticiens de confiance pour conduire les entretiens cliniques et les suivis psychothérapeutiques.
+            </p>
+          </div>
+
+          <div class="grade-card-item g-indigo">
+            <div class="sq-icon sq-indigo">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Psychiatre</h3>
+            <span class="g-role-txt">Haut gradé • Prescription &amp; Internement</span>
+            <p>
+              Ceux qui sont <strong>haut gradés</strong>, qui ont des responsabilités et peuvent aussi <mark class="hl-amber">prescrire des médicaments</mark> et <mark class="hl-amber">interner des citoyens sous contrainte ou non</mark> (actuellement que les cheffes : <strong>Illana</strong> et <strong>Lexie</strong>, puis le chef de l'hôpital <strong>Rallen</strong>).
+            </p>
+          </div>
+        </div>
+
+        <div class="prevention-line">
+          <span>📞 <strong>Numéros de prévention :</strong></span>
+          <span class="prev-pill"><b>3114</b> — Prévention du Suicide</span>
+          <span class="prev-pill"><b>3919</b> — Violences Femmes Info</span>
+          <span class="prev-pill"><b>119</b> — Allô Enfance en Danger</span>
+          <span class="prev-pill"><b>0 800 23 13 13</b> — Drogues Info Service</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ONGLET 3 : MÉDICAMENTS (CATÉGORIES SÉPARÉES + DÉFINITIONS + MÉTHADONE)
+    ========================================================== -->
+    <section id="tab-medicaments" class="tab-section">
+      <div class="hero-panel">
+        <span class="hero-badge">💊 Référentiel Médicamenteux &amp; Substitution</span>
+        <h1 class="hero-heading">Médicaments, Catégories &amp; Mécanique Méthadone</h1>
+        <p class="hero-text">
+          Classes thérapeutiques séparées avec leur définition, molécules, dosages courants, posologies types et règles de suivi. La prescription et l'internement relèvent des <strong>Psychiatres</strong> habilités (<strong>Illana</strong>, <strong>Lexie</strong> et le chef de l'hôpital <strong>Rallen</strong>).
+        </p>
+
+        <div class="search-field-wrap" style="margin-bottom:0;">
+          <svg class="search-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+          </svg>
+          <input
+            type="text"
+            id="medSearchInput"
+            class="search-field"
+            placeholder="Ex: sertraline, xanax, rispéridone, lithium, zolpidem, méthadone, seuil, flou..."
+            autocomplete="off"
+          />
+          <button type="button" id="clearMedSearchBtn" class="search-reset hidden" title="Effacer">✕</button>
+        </div>
+      </div>
+
+      <div class="categories-toolbar">
+        <div class="categories-pills-compact" id="medCategoryPills"></div>
+        <div class="fiches-counter" id="medCounter"></div>
+      </div>
+
+      <div id="medicationsContainer" class="med-sections-stack"></div>
+    </section>
+
+    <!-- =========================================================
+         ONGLET 4 : ANALYSE DE DOSSIER
+    ========================================================== -->
+    <section id="tab-analyse" class="tab-section">
+      <div class="analyzer-card">
+        <div class="analyzer-head">
+          <div>
+            <span class="hero-badge">Assistant d'Analyse Clinique PSS</span>
+            <h1 class="hero-heading" style="margin-top:0.55rem;">Analyse de Compte-Rendu &amp; Dossier</h1>
+            <p class="hero-text" style="margin-bottom:0;">
+              Collez ou rédigez vos notes d'entretien anonymisées. L'algorithme repère les <mark class="hl-amber">indicateurs cliniques</mark>, détecte les signaux d'alerte et propose les pistes de troubles et protocoles associés.
+            </p>
+          </div>
+
+          <div class="sample-group">
+            <button type="button" class="btn-sample" data-sample="trauma">Exemple 1 (Trauma)</button>
+            <button type="button" class="btn-sample" data-sample="humeur">Exemple 2 (Humeur)</button>
+            <button type="button" class="btn-sample" data-sample="epuisement">Exemple 3 (Épuisement)</button>
+          </div>
+        </div>
+
+        <textarea
+          id="caseNotesInput"
+          class="notes-area"
+          rows="7"
+          placeholder="Collez ou saisissez votre compte-rendu d'entretien anonymisé..."
+        ></textarea>
+
+        <div class="notes-footer-meta">
+          <span>🔒 Traitement 100% local dans votre navigateur (aucune donnée envoyée sur Internet).</span>
+          <span id="charCounter">0 caractère</span>
+        </div>
+
+        <div class="notes-btn-row">
+          <button type="button" id="clearNotesBtn" class="btn-clear-notes">Effacer le texte</button>
+          <button type="button" id="analyzeNotesBtn" class="btn-analyze-purple">✨ Analyser le compte-rendu</button>
+        </div>
+      </div>
+
+      <div id="analysisResults" class="analysis-results-wrap hidden"></div>
+    </section>
+
+    <!-- =========================================================
+         ONGLET 5 : FORMATION PSS
+    ========================================================== -->
+    <section id="tab-formation" class="tab-section">
+      <div class="hero-panel">
+        <span class="hero-badge">Parcours Pédagogique Officiel • Pôle PSS</span>
+        <h1 class="hero-heading">Guide complet de Formation PSS</h1>
+        <p class="hero-text">
+          Support structuré destiné aux praticiens et médecins du pôle : cadre d'accueil, procédures administratives <strong>MDT / HP</strong>, grille clinique des troubles, gestion d'une crise suicidaire, situations types, déontologie et quiz final de validation.
+        </p>
+
+        <div class="formation-nav-pills">
+          <a href="#form-sec-1" class="f-jump">1. Cadre &amp; Posture</a>
+          <a href="#form-sec-2" class="f-jump">2. Procédures MDT / HP</a>
+          <a href="#form-sec-3" class="f-jump">3. Sémiologie &amp; Troubles</a>
+          <a href="#form-sec-4" class="f-jump">4. Consultation</a>
+          <a href="#form-sec-5" class="f-jump">5. Crise Suicidaire</a>
+          <a href="#form-sec-6" class="f-jump">6. Situations Types</a>
+          <a href="#form-sec-7" class="f-jump">7. Déontologie</a>
+          <a href="#form-sec-8" class="f-jump">8. Quiz Validation</a>
+        </div>
+      </div>
+
+      <div class="formation-sections">
+        <article id="form-sec-1" class="f-module-card">
+          <div class="f-module-top">
+            <span class="f-sec-tag">Section 1 • Cadre &amp; Posture</span>
+            <span class="f-time-pill">🕒 10 min</span>
+          </div>
+          <h2 class="f-module-title">1. Introduction, Rôle du Pôle &amp; Qualités du Praticien</h2>
+
+          <div class="f-two-cols">
+            <div class="f-sub-box">
+              <h3>🎯 Objectifs pédagogiques</h3>
+              <p class="f-muted" style="margin-bottom:0.65rem;">À la fin de la formation, chaque praticien / médecin doit savoir :</p>
+              <ul class="f-bullet-list">
+                <li>Accueillir un patient ou un agent dans un cadre sécurisant et structuré.</li>
+                <li>Écouter, observer et recueillir des informations cliniques pertinentes sans jugement.</li>
+                <li>Repérer les grandes familles de troubles psychiatriques et appliquer la grille d'évaluation.</li>
+                <li>Repérer une situation de crise ou un risque suicidaire et agir avec discernement.</li>
+                <li>Appliquer rigoureusement les procédures <strong>MDT / HP</strong> et proposer une orientation ou un suivi cohérent.</li>
+              </ul>
+            </div>
+
+            <div class="f-sub-box">
+              <h3>🌐 Rôle du pôle psychologique (PSS)</h3>
+              <p>
+                Le pôle PSS assure l'écoute, l'évaluation, la prévention et le soutien psychologique des patients ainsi que des personnels des services publics (<strong>SAMC, police, justice, etc.</strong>).
+              </p>
+              <p style="margin-top:0.75rem;">
+                Le praticien ne se contente pas de poser une étiquette : il cherche à comprendre la situation globale de la personne, son retentissement au quotidien et la prise en charge la plus adaptée.
+              </p>
+              <div class="f-tags-line">
+                <span class="pill-tag pill-teal">Écoute &amp; Évaluation</span>
+                <span class="pill-tag pill-blue">SAMC • Police • Justice</span>
+                <span class="pill-tag pill-emerald">Prévention &amp; Suivi</span>
+              </div>
+            </div>
+          </div>
+
+          <h3 class="f-sub-heading">🌟 Les 10 qualités fondamentales</h3>
+          <div class="qualities-grid-2col">
+            <div class="q-card-clean">
+              <div class="q-card-head"><span class="q-num">1</span> <strong>Écoute active</strong></div>
+              <p>Laisser s'exprimer sans interrompre systématiquement, reformuler pour vérifier la bonne compréhension.</p>
+              <div class="q-example-box">Ex. : « Si je comprends bien, depuis cet événement, vous dormez mal et vous évitez de sortir. »</div>
+            </div>
+
+            <div class="q-card-clean">
+              <div class="q-card-head"><span class="q-num">2</span> <strong>Empathie</strong></div>
+              <p>Comprendre la souffrance du patient sans valider ni excuser des comportements dangereux ou illégaux.</p>
+              <div class="q-example-box">Ex. : « Je comprends que cette situation soit difficile pour vous. »</div>
+            </div>
+
+            <div class="q-card-clean">
+              <div class="q-card-head"><span class="q-num">3</span> <strong>Calme et patience</strong></div>
+              <p>Garder une posture posée et maîtrisée, même face à l'agitation, l'agressivité, la détresse ou une vive émotion.</p>
+            </div>
+
+            <div class="q-card-clean">
+              <div class="q-card-head"><span class="q-num">4</span> <strong>Capacité à questionner</strong></div>
+              <p>Privilégier les questions ouvertes, explorer l'évolution des symptômes, leurs conséquences et les attentes de la personne.</p>
+            </div>
+
+            <div class="q-card-clean">
+              <div class="q-card-head"><span class="q-num">5</span> <strong>Observation clinique</strong></div>
+              <p>Croiser le discours, le non-verbal, l'humeur apparente, l'agitation ou le ralentissement, la cohérence et le rythme.</p>
+            </div>
+
+            <div class="q-card-clean">
+              <div class="q-card-head"><span class="q-num">6</span> <strong>Discrétion &amp; secret professionnel</strong></div>
+              <p>Protéger les données confidentielles, dans les limites prévues par les règles de sécurité et le cadre professionnel.</p>
+            </div>
+
+            <div class="q-card-clean">
+              <div class="q-card-head"><span class="q-num">7</span> <strong>Discernement</strong></div>
+              <p>Distinguer un suivi ordinaire d'une situation nécessitant une intervention urgente.</p>
+            </div>
+
+            <div class="q-card-clean">
+              <div class="q-card-head"><span class="q-num">8</span> <strong>Adaptabilité</strong></div>
+              <p>Ajuster son attitude et son rythme selon la clinique du moment (anxiété, crise psychotique, dissociation, crise maniaque, deuil, etc.).</p>
+            </div>
+
+            <div class="q-card-clean">
+              <div class="q-card-head"><span class="q-num">9</span> <strong>Alliance thérapeutique &amp; qualité relationnelle</strong></div>
+              <p>Instaurer un climat de confiance, de clarté et de fiabilité, proposer des pistes de réflexion et faire vivre une relation crédible.</p>
+            </div>
+
+            <div class="q-card-clean">
+              <div class="q-card-head"><span class="q-num">10</span> <strong>Neutralité</strong></div>
+              <p>Ne pas imposer ses opinions personnelles, ne pas juger moralement et ne pas prendre parti.</p>
+            </div>
+          </div>
+
+          <div class="f-callout-box">
+            <div class="f-callout-head">
+              <span>💬 Question participative : « Selon vous, quelle est la qualité la plus déterminante chez un praticien du pôle PSS, et dans quelle situation fait-elle le plus la différence ? »</span>
+              <button type="button" class="btn-reveal" data-target="rep-sec-1">Afficher le repère d'animation</button>
+            </div>
+            <div id="rep-sec-1" class="f-reveal-content hidden">
+              <strong>Repère formateur :</strong> Souligner que <em>l'écoute active alliée au calme</em> permet de désamorcer la majorité des tensions initiales, tandis que le <em>discernement</em> protège la vie du patient lors des situations de crise aiguë.
+            </div>
+          </div>
+        </article>
+
+        <article id="form-sec-2" class="f-module-card">
+          <div class="f-module-top">
+            <span class="f-sec-tag">Section 2 • Procédures &amp; Organisation</span>
+            <span class="f-time-pill">🕒 10 min</span>
+          </div>
+          <h2 class="f-module-title">2. Organisation &amp; Fonctionnement Interne du Pôle PSS</h2>
+
+          <div class="f-sub-box" style="margin-bottom:1.2rem;">
+            <h3>📝 A. Procédure administrative sur le MDT</h3>
+            <ol class="f-steps-list" style="margin-top:0.85rem;">
+              <li><span class="step-dot">1</span> <div>Ouvrir l'onglet <strong>« Mon Bureau »</strong>.</div></li>
+              <li><span class="step-dot">2</span> <div>Créer un <strong>« Nouveau Dossier »</strong> intitulé : <code class="code-badge">Nom Prénom du patient</code>.</div></li>
+              <li>
+                <span class="step-dot">3</span>
+                <div style="width:100%;">
+                  <strong>Configurer le partage :</strong>
+                  <ul class="mdt-sublist">
+                    <li>À droite, choisir <strong>« Une division »</strong> et sélectionner <strong>PSS</strong>.</li>
+                    <li>Définir le droit d'accès sur <strong>« Lecture »</strong>.</li>
+                  </ul>
+                  <div class="mdt-warning-pill">
+                    ⚠️ Cliquer impérativement sur <u>« Partager »</u> pour rendre le dossier visible à l'équipe.
+                  </div>
+                </div>
+              </li>
+              <li><span class="step-dot">4</span> <div><strong>Comptes-rendus officiels :</strong> Dans la zone <strong>« Contenu »</strong> en bas, cliquer sur <strong>« Nouveau Document »</strong> pour rédiger le rapport officiel.</div></li>
+              <li><span class="step-dot">5</span> <div><strong>Notes de séance :</strong> Utiliser l'espace de notes libres au-dessus pour les notes brutes ou l'organisation personnelle.</div></li>
+              <li><span class="step-dot">6</span> <div><strong>Trames :</strong> Utiliser les modèles disponibles sur le MDT en veillant à garder un contenu clair, propre et professionnel.</div></li>
+            </ol>
+          </div>
+
+          <div class="f-two-cols" style="margin-bottom:1.2rem;">
+            <div class="f-sub-box">
+              <h3>🎖️ B. Valorisation &amp; certifications</h3>
+              <ul class="f-bullet-list">
+                <li>L'investissement au sein du PSS est reconnu lors des cérémonies officielles et promotions de grade.</li>
+                <li>Délivrance des certificats officiels relevant du pôle psychiatrique.</li>
+              </ul>
+            </div>
+
+            <div class="f-sub-box">
+              <h3>📋 C. Suivi préventif des services publics</h3>
+              <ul class="f-bullet-list">
+                <li><strong>Public concerné :</strong> Agents du SAMC et autres services publics (police, justice, etc.).</li>
+                <li><strong>Fréquence :</strong> Toutes les <span style="color:var(--emerald-bright); font-weight:700;">3 à 4 semaines</span>.</li>
+                <li><strong>Objectif :</strong> Prévenir le burn-out, le TSPT et évaluer régulièrement l'état psychologique des personnels exposés au terrain.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="f-two-cols">
+            <div class="f-sub-box">
+              <h3>🏥 D. Hospitalisation Psychiatrique (HP)</h3>
+              <div class="hp-subcards-grid">
+                <div class="hp-mini-card">
+                  <strong>Hospitalisation libre</strong>
+                  <p>Réalisée avec le consentement du patient (besoin de mise au repos, cadre protecteur, suivi rapproché).</p>
+                </div>
+                <div class="hp-mini-card">
+                  <strong>Hospitalisation sous contrainte</strong>
+                  <p>Soumise à validation de la direction / des psychiatres référents (<strong>Illana, Lexie, Rallen</strong> ou référents désignés).</p>
+                </div>
+              </div>
+              <ul class="f-bullet-list" style="margin-top:0.8rem;">
+                <li><strong>🚨 Exception d'urgence vitale :</strong> En cas de tentative de suicide (TS) ou de danger grave et imminent pour soi-même ou autrui, le médecin intervient sans attendre pour sécuriser le patient.</li>
+                <li><strong>Encodage MDT :</strong> Ajouter le suffixe <mark class="hl-amber">HP</mark> dans l'intitulé du dossier/fiche de tout patient hospitalisé à l'étage psychiatrique.</li>
+              </ul>
+            </div>
+
+            <div class="f-sub-box">
+              <h3>🌳 E. Séances en extérieur</h3>
+              <ul class="f-bullet-list">
+                <li>Possibles dans un lieu calme et adapté (parc, environnement apaisant) afin de favoriser l'apaisement.</li>
+                <li><strong>Condition :</strong> Demande préalable validée par la direction du pôle PSS via le formulaire / template dédié.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article id="form-sec-3" class="f-module-card">
+          <div class="f-module-top">
+            <span class="f-sec-tag">Section 3 • Sémiologie &amp; Clinique</span>
+            <span class="f-time-pill">🕒 20 min</span>
+          </div>
+          <h2 class="f-module-title">3. Compréhension des Troubles (Grille Standard)</h2>
+
+          <div class="f-rule-strip">
+            <strong>Règle clinique préalable :</strong> Un symptôme isolé ou une réaction émotionnelle ponctuelle ne suffit pas à poser un diagnostic. Il faut toujours évaluer la <strong>durée</strong>, l'<strong>intensité</strong>, le <strong>contexte</strong>, le <strong>retentissement quotidien</strong> et écarter une cause médicale, une intoxication ou un sevrage (les repères de type mhGAP de l'OMS rappellent l'importance d'une évaluation globale et structurée).
+            <div style="margin-top:0.55rem; color:var(--txt-primary); font-weight:700;">
+              Grille Standard d'Évaluation Clinique : Définition — Causes / Facteurs de risque — Signes cliniques — Évaluation / Examens — Prise en charge — Complications
+            </div>
+          </div>
+
+          <div class="f-filter-pills" id="formationDisorderFilters">
+            <button type="button" class="f-pill active" data-fcat="all">Tous les troubles (8)</button>
+            <button type="button" class="f-pill" data-fcat="psychose">Psychotiques &amp; Schizophrénie</button>
+            <button type="button" class="f-pill" data-fcat="humeur">Troubles de l'humeur</button>
+            <button type="button" class="f-pill" data-fcat="perso">Personnalité &amp; Dissociatifs</button>
+            <button type="button" class="f-pill" data-fcat="tspt-add">TSPT &amp; Addictions</button>
+          </div>
+
+          <div id="formationDisordersList" class="f-disorders-stack"></div>
+
+          <div class="f-callout-box" style="margin-top:1.35rem;">
+            <div class="f-callout-head">
+              <span>💬 Question participative : « Un patient est très triste depuis deux jours après une rupture. Peut-on déjà affirmer qu'il souffre de dépression ? »</span>
+              <button type="button" class="btn-reveal" data-target="rep-sec-3">Afficher le repère d'animation</button>
+            </div>
+            <div id="rep-sec-3" class="f-reveal-content hidden">
+              <strong>Réponse :</strong> <strong>Non.</strong> Une tristesse réactionnelle de 2 jours après une rupture relève d'une réaction émotionnelle normale ou d'un trouble de l'adaptation. Un épisode dépressif caractérisé nécessite une durée d'au moins <strong>2 semaines</strong> avec retentissement global (anhédonie, sommeil, énergie, fonctionnement).
+            </div>
+          </div>
+        </article>
+
+        <article id="form-sec-4" class="f-module-card">
+          <div class="f-module-top">
+            <span class="f-sec-tag">Section 4 • Pratique Clinique</span>
+            <span class="f-time-pill">🕒 15 min</span>
+          </div>
+          <h2 class="f-module-title">4. Mener une Consultation Psychiatrique</h2>
+          <p class="f-muted" style="margin-bottom:1.1rem;">Une consultation efficace suit une trame claire tout en laissant la place au récit de la personne :</p>
+
+          <ol class="f-steps-list">
+            <li><span class="step-dot">1</span> <div><strong>Étape 1 — Accueillir :</strong> Se présenter, installer un cadre calme et sécurisant, expliquer le déroulement. <em>Ex. : « Bonjour, je suis le Dr X. Nous allons prendre le temps de comprendre ce qui vous amène ; vous pouvez commencer par me raconter ce qui se passe pour vous. »</em></div></li>
+            <li><span class="step-dot">2</span> <div><strong>Étape 2 — Comprendre le motif :</strong> « Qu'est-ce qui vous amène aujourd'hui ? Depuis quand ressentez-vous cela ? Qu'est-ce qui a changé récemment ? Qu'est-ce qui vous gêne le plus au quotidien ? »</div></li>
+            <li><span class="step-dot">3</span> <div><strong>Étape 3 — Explorer les symptômes :</strong> Humeur et émotions, sommeil, appétit et énergie, pensées et concentration, perceptions inhabituelles, consommations de substances, idées suicidaires ou comportements dangereux, antécédents, traitements et habitudes de vie.</div></li>
+            <li><span class="step-dot">4</span> <div><strong>Étape 4 — Reformuler :</strong> Synthétiser pour vérifier la compréhension et valider l'écoute. <em>Ex. : « Si je résume, vous avez commencé à mal dormir après cet événement, vous vous sentez isolé et vous avez du mal à travailler — est-ce que j'ai bien compris ? »</em></div></li>
+            <li><span class="step-dot">5</span> <div><strong>Étape 5 — Construire un projet &amp; encoder :</strong> Expliquer ce qui a été compris, définir avec la personne les prochaines étapes (suivi, orientation, prise en charge urgente) et rédiger le compte-rendu sur le <strong>MDT</strong> (<code>Mon Bureau &gt; Dossier Patient &gt; Partage PSS</code>).</div></li>
+          </ol>
+
+          <div class="f-callout-box" style="margin-top:1.25rem;">
+            <div class="f-callout-head">
+              <span>🎭 Exercice participatif (mise en situation) : Un praticien joue le psychiatre, un autre le patient qui dit : « Je ne dors plus, je suis épuisé et je n'ai plus envie de voir personne. »</span>
+              <button type="button" class="btn-reveal" data-target="rep-sec-4">Afficher le repère</button>
+            </div>
+            <div id="rep-sec-4" class="f-reveal-content hidden">
+              <strong>Grille d'observation :</strong> Vérifier que le praticien valide la fatigue, explore la durée des troubles, questionne l'appétit, l'anhédonie et recherche avec tact d'éventuelles idées noires avant de conclure.
+            </div>
+          </div>
+        </article>
+
+        <article id="form-sec-5" class="f-module-card">
+          <div class="f-module-top">
+            <span class="f-sec-tag">Section 5 • Urgence Vitale &amp; Protocole</span>
+            <span class="f-time-pill">🕒 25 min</span>
+          </div>
+          <h2 class="f-module-title">5. Gestion d'une Crise Suicidaire &amp; Protocoles HP</h2>
+          <p class="f-muted" style="margin-bottom:1.15rem;">
+            La priorité absolue est de préserver la vie tout en maintenant un lien permettant au patient de rester en contact (dans le respect de la dignité de la personne et d'une coordination étroite avec les secours, selon les principes de l'OMS).
+          </p>
+
+          <div class="f-sub-box" style="margin-bottom:1.2rem;">
+            <h3>🚨 Phase 1 : Sur le terrain (risque imminent / situation en hauteur)</h3>
+            <ol class="f-steps-list" style="margin-top:0.85rem;">
+              <li>
+                <span class="step-dot">1</span>
+                <div style="width:100%;">
+                  <strong>Étape 1 — Sécuriser les lieux :</strong> Prévenir les équipes compétentes (secours, forces de l'ordre, secours spécialisés), empêcher l'approche de personnes non formées, limiter les spectateurs et stimulations inutiles. Ne jamais prendre de risque physique sans sécurisation ni agir seul de façon imprudente.
+                  <div style="margin-top:0.5rem;">
+                    <button type="button" class="btn-reveal" data-target="rep-hauteur">Question de réflexion : « Pourquoi ne pas se précipiter vers le patient ? » — Voir la réponse</button>
+                    <div id="rep-hauteur" class="f-reveal-content hidden">
+                      Une approche brusque ou non sécurisée peut déclencher un mouvement de panique, une perte d'équilibre ou un passage à l'acte impulsif tout en mettant le secouriste en danger vital.
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><span class="step-dot">2</span> <div><strong>Étape 2 — Créer le contact :</strong> Se présenter clairement, adopter une voix calme, des phrases courtes et une posture non menaçante. <em>Ex. : « Bonjour, je suis le Dr Fox. Je suis là pour vous aider, je ne vais pas vous forcer à parler. Acceptez-vous qu'on reste ensemble quelques instants ? »</em></div></li>
+              <li><span class="step-dot">3</span> <div><strong>Étape 3 — Reconnaître la souffrance :</strong> Ne pas minimiser la douleur vécue (<em>« Je vois que vous souffrez énormément en ce moment. Je veux comprendre ce qui vous a amené jusqu'ici. »</em>) — reconnaître la souffrance n'approuve pas le geste et aide à maintenir le dialogue.</div></li>
+              <li><span class="step-dot">4</span> <div><strong>Étape 4 — Évaluer le danger immédiat :</strong> Poser des questions directes et adaptées (« Voulez-vous mourir maintenant ? Pensez-vous sauter dans les prochaines minutes ? Avez-vous déjà commencé un geste ou réfléchissez-vous encore ? Avez-vous consommé de l'alcool ou des substances aujourd'hui ? Y a-t-il quelqu'un à contacter ? ») et transmettre les informations utiles aux équipes.</div></li>
+              <li>
+                <span class="step-dot">5</span>
+                <div style="width:100%;">
+                  <strong>Étape 5 — Désamorcer la crise :</strong> Ralentir la situation et avancer étape par étape dans l'instant présent (<em>« On n'a pas besoin de régler toute votre vie maintenant ; concentrons-nous sur les prochaines minutes, une étape à la fois. »</em>).
+                  <div class="dont-panel" style="margin-top:0.65rem;">
+                    <h4>❌ À éviter absolument</h4>
+                    <ul>
+                      <li>• « Pensez à votre famille, vous n'avez pas le droit de faire ça. »</li>
+                      <li>• « Vous faites ça pour attirer l'attention. »</li>
+                      <li>• « Si vous sautez, vous allez mourir. »</li>
+                      <li>• « Descendez immédiatement ou je vous laisse. »</li>
+                      <li>• Et les promesses irréalistes : « Tout va s'arranger, c'est sûr. »</li>
+                    </ul>
+                  </div>
+                </div>
+              </li>
+              <li><span class="step-dot">6</span> <div><strong>Étape 6 — Favoriser la mise en sécurité :</strong> Obtenir la coopération du patient vers une zone sécurisée ou laisser les équipes formées réaliser l'intervention physique selon les procédures.</div></li>
+              <li><span class="step-dot">7</span> <div><strong>Étape 7 — Après la mise en sécurité :</strong> Évaluation médicale (blessures, intoxication, conscience) et psychiatrique approfondie, recherche des facteurs déclencheurs et ressources, élaboration d'un plan de sécurité et organisation du suivi (une crise n'est pas terminée dès que le patient est redescendu).</div></li>
+            </ol>
+          </div>
+
+          <div class="f-two-cols">
+            <div class="f-sub-box">
+              <h3>🎭 Mise en situation collective</h3>
+              <p><strong>Scénario :</strong> Un patient en hauteur dit : <em>« Personne ne m'aime, je veux en finir. Ne vous approchez pas. »</em> Un praticien joue le psychiatre, un autre le patient, les autres observent.</p>
+              <p style="margin-top:0.55rem;"><strong>Points de débriefing :</strong></p>
+              <ul class="f-bullet-list">
+                <li>Calme maintenu ?</li>
+                <li>Souffrance reconnue ?</li>
+                <li>Questions directes adaptées ?</li>
+                <li>Absence de jugement ou de menace ?</li>
+                <li>Sécurité et coordination des secours anticipées ?</li>
+                <li>Alternatives possibles ?</li>
+              </ul>
+            </div>
+
+            <div class="f-sub-box" style="border-color: rgba(244,63,94,0.35);">
+              <h3>🏥 Phase 2 : Prise en charge hospitalière (règles PSS)</h3>
+              <ul class="f-bullet-list">
+                <li><strong>⚠️ Hospitalisation obligatoire :</strong> Après toute TS, une hospitalisation d'au moins <strong>une nuit</strong> est strictement obligatoire selon le protocole du pôle.</li>
+                <li><strong>⚠️ Entretien de sortie :</strong> Un entretien approfondi avec un <strong>psychiatre du pôle</strong> est impératif avant toute autorisation de sortie.</li>
+                <li><strong>Hébergement &amp; encodage :</strong> Placement en chambre d'HP (ou chambre sécurisée adaptée selon disponibilité et gravité) et encodage du dossier MDT avec le suffixe <mark class="hl-amber">HP</mark>.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article id="form-sec-6" class="f-module-card">
+          <div class="f-module-top">
+            <span class="f-sec-tag">Section 6 • Conduite à Tenir</span>
+            <span class="f-time-pill">🕒 12 min</span>
+          </div>
+          <h2 class="f-module-title">6. Situations Types</h2>
+
+          <div class="f-two-cols">
+            <div class="f-sub-box">
+              <h3>⚡ Patient agressif ou agité</h3>
+              <p>Peut être lié à la peur, la douleur, une intoxication, un trouble psychiatrique ou une incompréhension. Garder une distance de sécurité, parler calmement, éviter les provocations ou confrontations inutiles, poser des limites claires (<em>« Je comprends que vous soyez en colère ; je veux vous aider, mais nous devons pouvoir discuter sans menaces. »</em>) et demander du renfort si la sécurité est menacée.</p>
+            </div>
+
+            <div class="f-sub-box">
+              <h3>🩹 Automutilation</h3>
+              <p>Évaluer la gravité des lésions et orienter vers les soins physiques si nécessaire, puis explorer l'émotion, la tension ou le déclencheur ayant mené au geste, sans culpabiliser.</p>
+            </div>
+
+            <div class="f-sub-box">
+              <h3>💊 Patient qui demande des médicaments</h3>
+              <p>Clarifier la demande (<em>« Qu'est-ce que vous attendez de ce médicament ? Qu'est-ce qui vous gêne actuellement ? En avez-vous déjà pris ou eu un traitement qui vous a aidé ? »</em>), vérifier l'historique et le cadre autorisé. Ne pas prescrire par automatisme pour calmer une émotion ou éviter un entretien difficile ; refuser proprement toute demande injustifiée ou hors cadre en expliquant la décision.</p>
+            </div>
+
+            <div class="f-sub-box">
+              <h3>🛡️ Patient victime d'un traumatisme</h3>
+              <p>Après une agression, un accident ou un événement menaçant (pouvant entraîner des reviviscences, évitement, hypervigilance ou détresse, comme décrit dans le TSPT selon l'OMS), écouter sans forcer le récit détaillé, respecter le rythme de la personne, ne pas minimiser, vérifier la sécurité et proposer un suivi adapté.</p>
+            </div>
+          </div>
+        </article>
+
+        <article id="form-sec-7" class="f-module-card">
+          <div class="f-module-top">
+            <span class="f-sec-tag">Section 7 • Déontologie</span>
+            <span class="f-time-pill">🕒 8 min</span>
+          </div>
+          <h2 class="f-module-title">7. Éthique, Confidentialité &amp; Posture Professionnelle</h2>
+
+          <ul class="f-bullet-list" style="margin-bottom:1.15rem;">
+            <li><strong>Secret médical :</strong> Règle de confidentialité dans le cadre professionnel, avec les exceptions prévues par les règles légales et de sécurité (notamment en cas de danger grave et imminent).</li>
+            <li><strong>Ne pas juger :</strong> Comprendre, évaluer et accompagner sans punir ni humilier, même face à des addictions, des comportements difficiles ou des réactions intenses.</li>
+            <li><strong>Ne pas coller d'étiquette trop vite :</strong> Un mensonge, une colère ou une menace de départ ne signent pas automatiquement un trouble de la personnalité ; il faut analyser le contexte et les causes.</li>
+            <li><strong>Travailler en équipe :</strong> Partager les dossiers selon la procédure MDT (accès PSS), discuter des situations complexes, pratiquer la supervision et le soutien entre pairs pour prévenir la surcharge émotionnelle.</li>
+          </ul>
+
+          <div class="f-callout-box">
+            <div class="f-callout-head">
+              <span>💬 Question participative : « Un patient vous confie une information sensible et vous demande de ne jamais la répéter. Que faites-vous si vous pensez qu'il représente un danger immédiat pour lui-même ou pour quelqu'un d'autre ? »</span>
+              <button type="button" class="btn-reveal" data-target="rep-sec-7">Afficher le repère d'animation</button>
+            </div>
+            <div id="rep-sec-7" class="f-reveal-content hidden">
+              <strong>Repère déontologique :</strong> La protection de la vie prime en cas de <strong>danger grave et imminent</strong>. On explique avec transparence et calme au patient que sa sécurité (ou celle d'autrui) oblige à alerter les médecins/psychiatres référents et les secours compétents, tout en limitant le partage strictement aux professionnels concernés.
+            </div>
+          </div>
+        </article>
+
+        <article id="form-sec-8" class="f-module-card">
+          <div class="f-module-top">
+            <span class="f-sec-tag">Section 8 • Synthèse &amp; Validation</span>
+            <span class="f-time-pill">🕒 5 min</span>
+          </div>
+          <h2 class="f-module-title">8. Conclusion &amp; Quiz d'Évaluation</h2>
+
+          <div class="f-sub-box" style="margin-bottom:1.35rem;">
+            <h3>✅ Les 5 réflexes à retenir</h3>
+            <ol class="f-steps-list" style="margin-top:0.75rem;">
+              <li><span class="step-dot">1</span> <div>Écouter avant de conclure.</div></li>
+              <li><span class="step-dot">2</span> <div>Observer et recueillir les informations importantes avec méthode.</div></li>
+              <li><span class="step-dot">3</span> <div>Évaluer le risque, notamment suicidaire.</div></li>
+              <li><span class="step-dot">4</span> <div>Rester calme et empathique, même en situation difficile.</div></li>
+              <li><span class="step-dot">5</span> <div>Construire un suivi cohérent et savoir demander de l'aide à l'équipe.</div></li>
+            </ol>
+          </div>
+
+          <div class="quiz-box">
+            <div class="quiz-head">
+              <div>
+                <h3>📝 Quiz final de validation des acquis (5 questions)</h3>
+                <p class="f-muted">Sélectionnez une réponse pour chaque question puis validez pour calculer votre score.</p>
+              </div>
+              <div class="quiz-actions">
+                <button type="button" id="validateQuizBtn" class="btn-solid-emerald">Valider le quiz</button>
+                <button type="button" id="resetQuizBtn" class="btn-clear-notes">Réinitialiser</button>
+              </div>
+            </div>
+
+            <div id="quizResultBanner" class="quiz-score-banner hidden"></div>
+            <div id="quizQuestionsContainer" class="quiz-list"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       MODALE FICHE CLINIQUE DÉTAILLÉE (6 SECTIONS)
+  ========================================================== -->
+  <div id="disorderModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel">
+      <div class="modal-top">
+        <div>
+          <div class="modal-meta-badges" id="modalBadges"></div>
+          <h2 id="modalTitle" class="modal-heading">Titre du trouble</h2>
+          <p id="modalSummary" class="modal-sub-summary"></p>
+
+          <div class="modal-jump-bar" id="modalJumpBar">
+            <button type="button" class="jump-pill active" data-jump="sec-1">1. Définition</button>
+            <button type="button" class="jump-pill" data-jump="sec-2">2. Causes &amp; Risques</button>
+            <button type="button" class="jump-pill" data-jump="sec-3">3. Signes cliniques</button>
+            <button type="button" class="jump-pill" data-jump="sec-4">4. Évaluation &amp; Prise en charge ★</button>
+            <button type="button" class="jump-pill" data-jump="sec-5">5. Complications</button>
+            <button type="button" class="jump-pill" data-jump="sec-6">6. Médicaments</button>
+          </div>
+        </div>
+        <button type="button" id="closeModalBtn" class="modal-x" aria-label="Fermer">✕</button>
+      </div>
+
+      <div class="modal-scroll-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODALE RÉFLEXE URGENCE
+  ========================================================== -->
+  <div id="emergencyModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="emergencyHeading">
+    <div class="modal-panel modal-panel-sm">
+      <div class="modal-top">
+        <div>
+          <span class="urgence-badge">⚠️ PROTOCOLE PRATICIEN PSS</span>
+          <h2 id="emergencyHeading" class="modal-heading" style="margin-top:0.4rem;">Réflexe Sécurité &amp; Prévention</h2>
+        </div>
+        <button type="button" id="closeEmergencyBtn" class="modal-x" aria-label="Fermer">✕</button>
+      </div>
+      <div class="modal-scroll-body">
+        <div class="detail-card-box" style="border-color:rgba(244,63,94,0.4);">
+          <h3 style="margin-bottom:0.45rem; color:#fb7185;">🚨 Signaux d'alerte aiguë</h3>
+          <ul class="detail-list">
+            <li>• Idées suicidaires actives ou scénarisées, tentative de suicide (TS) ou automutilation grave.</li>
+            <li>• Décompensation psychotique aiguë, agitation incontrôlable ou danger grave et imminent.</li>
+          </ul>
+        </div>
+        <div class="detail-card-box" style="border-color:rgba(16,185,129,0.4);">
+          <h3 style="margin-bottom:0.45rem; color:#34d399;">🧭 Conduite à tenir PSS</h3>
+          <ul class="detail-list">
+            <li>• <strong>Protéger le secret médical</strong> tout en assurant la sécurité immédiate (ne jamais laisser la personne seule).</li>
+            <li>• Solliciter un <strong>Psychiatre</strong> du pôle (<strong>Illana</strong>, <strong>Lexie</strong> ou <strong>Rallen</strong>) pour prescription ou hospitalisation HP.</li>
+            <li>• Lignes de prévention : <strong>3114</strong> (Prévention du Suicide) • <strong>3919</strong> (Violences Femmes Info) • <strong>119</strong> (Enfance en danger).</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
