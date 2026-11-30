@@ -1721,7 +1721,7 @@ function renderMedications() {
               <div class="methadone-col-card">
                 <strong>📈 Évolution du compteur</strong>
                 <ul>
-                  <li><strong>+1 par jour de drogue :</strong> chaque jour où le personnage consomme de la drogue, le compteur augmente de 1.</li>
+                  <li><strong>+1 par jour de drogue :</strong> chaque jour où le patient consomme de la drogue, le compteur augmente de 1.</li>
                   <li><strong>-1 par jour de sevrage propre :</strong> sans drogue de la journée avec prise de méthadone, le compteur baisse de 1 (maximum une fois par jour).</li>
                   <li><strong>La drogue est prioritaire :</strong> drogue + méthadone le même jour = journée comptée comme jour de drogue (+1, pas de baisse).</li>
                   <li><strong>L'alcool à part :</strong> aucun impact sur le compteur d'addiction et n'empêche pas la méthadone de faire effet.</li>
@@ -1731,7 +1731,7 @@ function renderMedications() {
                 <strong>⚠️ Seuil &amp; symptômes</strong>
                 <ul>
                   <li>Seuil fixé (par défaut <strong>3</strong>).</li>
-                  <li>Tant que le compteur est supérieur à ce seuil (au-dessus de 3 par défaut), le personnage subit régulièrement des effets de manque/addiction : <strong>flou, chutes, étourdissements</strong>.</li>
+                  <li>Tant que le compteur est supérieur à ce seuil (au-dessus de 3 par défaut), le patient subit régulièrement des effets de manque/addiction : <strong>flou, chutes, étourdissements</strong>.</li>
                 </ul>
               </div>
               <div class="methadone-col-card">
