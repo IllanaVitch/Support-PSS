@@ -1276,20 +1276,17 @@ const DISORDERS = [
    DONNÉES DE LA PAGE FORMATION PSS (SECTION 3 SPACIEUSE & QUIZ)
 ========================================================= */
 const FORMATION_DISORDERS = [
-  {
+    {
     id: "f-psychose",
     cat: "psychose",
     badge: "c-psychotique",
     badgeLabel: "Psychotiques & Schizophrénie",
     title: "A. Troubles psychotiques & Schizophrénie",
     rubrics: [
-      { label: "Définition", color: "", text: "Trouble chronique caractérisé par une altération du contact avec la réalité et une désorganisation de la pensée, des perceptions et du comportement (ce n'est pas un dédoublement de la personnalité / TDI)." },
-      { label: "Causes & facteurs de risque", color: "", text: "Vulnérabilité neurobiologique (déséquilibres dopaminergiques/glutamatergiques, facteurs génétiques sans cause unique), stress intense, consommations de toxiques (cannabis, hallucinogènes), traumatismes précoces." },
-      { label: "Signes cliniques", color: "lbl-orange", full: true, text: "• Symptômes positifs (ajouts à l'expérience habituelle) : hallucinations (auditives, visuelles), idées délirantes (persécution, grandeur), désorganisation du discours ou du comportement.\n• Symptômes négatifs (diminution/perte) : émoussement affectif, anhédonie (perte de plaisir), retrait social sévère, baisse d'initiative.\n• Symptômes cognitifs : troubles de l'attention, de la mémoire de travail et des fonctions exécutives." },
-      { type: "callout", text: "Posture face aux croyances : ne pas ridiculiser ni chercher à gagner un débat frontal ; valider l'émotion vécue.\n• Ex. Patient : « Je sais que vous travaillez pour ceux qui me surveillent. » → Réponse adaptée : « Vous avez l'impression d'être surveillé et cela semble vous inquiéter ; j'aimerais comprendre ce qui vous fait ressentir cela. »\n• À éviter : « C'est complètement faux, vous êtes fou. »" },
-      { label: "Évaluation & Examens", color: "", text: "Entretien clinique approfondi, observation du discours et du cours de la pensée, recherche d'intoxication, de sevrage ou de cause médicale." },
-      { label: "Prise en charge", color: "lbl-emerald", text: "Traitement antipsychotique, psychothérapie (ex. TCC), hospitalisation HP en cas de crise aiguë ou de dangerosité." },
-      { label: "Complications", color: "lbl-rose", full: true, text: "Risque suicidaire élevé, isolement extrême, désinsertion sociale/professionnelle, mise en danger et addictions secondaires." }
+      { label: "L'essentiel", color: "", text: "Altération du contact avec la réalité (ce n'est pas un dédoublement de personnalité)." },
+      { label: "Signes clés", color: "lbl-orange", text: "Hallucinations (voix, visions), idées délirantes, désorganisation ou retrait social." },
+      { label: "Posture PSS", color: "lbl-emerald", text: "Rester calme, ne pas débattre frontalement du délire, valider l'émotion et orienter vers un psychiatre (ou HP si danger)." },
+      { label: "Risque principal", color: "lbl-rose", text: "Mise en danger, isolement sévère et risque suicidaire." }
     ]
   },
   {
@@ -1297,14 +1294,12 @@ const FORMATION_DISORDERS = [
     cat: "humeur",
     badge: "c-humeur",
     badgeLabel: "Troubles de l'humeur",
-    title: "B.1 Dépression caractérisée / sévère (vs déprime passagère)",
+    title: "B.1 Dépression caractérisée (vs déprime passagère)",
     rubrics: [
-      { label: "Définition", color: "", text: "Épisode dépressif durable (généralement au moins 2 semaines d'intensité marquée) altérant l'humeur, l'énergie et le fonctionnement quotidien — distinct d'une déprime passagère et réactionnelle de courte durée." },
-      { label: "Causes & facteurs de risque", color: "", text: "Facteurs biologiques/hormonaux, vulnérabilité familiale, événements de vie éprouvants (deuil, rupture, perte d'emploi), isolement, alcool ou autres substances." },
-      { label: "Signes cliniques", color: "lbl-orange", full: true, text: "Tristesse persistante, irritabilité ou sentiment de vide, anhédonie (perte d'intérêt ou de plaisir), fatigue intense, troubles du sommeil (insomnie ou hypersomnie) ou de l'appétit, ralentissement ou agitation psychomotrice, dévalorisation/culpabilité excessive, difficultés de concentration, idées noires ou suicidaires." },
-      { label: "Évaluation", color: "", text: "Entretien clinique et échelles d'évaluation (ex. MADRS, Beck) ; question clé : « Qu'est-ce qui a changé dans votre quotidien depuis que vous vous sentez comme ça ? »" },
-      { label: "Prise en charge", color: "lbl-emerald", text: "Psychothérapie (TCC, thérapie de soutien/analytique) et/ou antidépresseurs selon la sévérité." },
-      { label: "Complications", color: "lbl-rose", full: true, text: "Risque suicidaire majeur, désinsertion sociale/professionnelle, incurie, retentissement somatique et rechutes dépressives." }
+      { label: "L'essentiel", color: "", text: "Tristesse durable (au moins 2 semaines) avec retentissement sur le quotidien." },
+      { label: "Signes clés", color: "lbl-orange", text: "Perte de plaisir, fatigue intense, troubles du sommeil/appétit, dévalorisation, idées noires." },
+      { label: "Posture PSS", color: "lbl-emerald", text: "Écoute bienveillante, évaluer le risque suicidaire, orienter vers un suivi (psychologue / psychiatre)." },
+      { label: "Risque principal", color: "lbl-rose", text: "Risque suicidaire et isolement." }
     ]
   },
   {
@@ -1314,12 +1309,10 @@ const FORMATION_DISORDERS = [
     badgeLabel: "Troubles de l'humeur",
     title: "B.2 Trouble bipolaire (Type I, Type II, Cyclothymie)",
     rubrics: [
-      { label: "Définitions", color: "", full: true, text: "🌞 Type I : Épisodes maniaques francs (euphorie ou irritabilité intense, énergie débordante, diminution nette du besoin de sommeil, prise de risques, parfois symptômes psychotiques) alternant avec des épisodes dépressifs lourds.\n🌤️ Type II : Épisodes hypomaniaques (moins intenses et sans rupture psychotique franche) alternant avec des épisodes dépressifs majeurs.\n🌫️ Cyclothymie : Fluctuations chroniques de l'humeur (sur au moins 2 ans) avec symptômes hypomaniaques et dépressifs atténués." },
-      { type: "callout", text: "Spécificités cliniques : Cycles rapides (4 épisodes ou plus par an) et états mixtes (mélange simultané de symptômes maniaques et dépressifs, à très fort risque suicidaire)." },
-      { label: "Causes & facteurs de risque", color: "", text: "Prédisposition familiale et biologique, manque de sommeil, stress aigu, ruptures de traitement, alcool et toxiques." },
-      { label: "Signes cliniques (épisode maniaque/hypomaniaque)", color: "lbl-orange", text: "Exaltation de l'humeur ou forte irritabilité, accélération du discours / fuite des idées, sommeil très réduit sans fatigue ressentie, sentiment de puissance ou dépenses/conduites à risque." },
-      { label: "Évaluation & Prise en charge", color: "lbl-emerald", text: "Entretien clinique approfondi, bilan médical/toxicologique pour écarter une cause organique ou toxique. Stabilisation de l'humeur (médication adaptée), psychoéducation, thérapie et hygiène de vie." },
-      { label: "Complications", color: "lbl-rose", text: "Conséquences financières ou relationnelles graves, décompensations psychotiques, conduites addictives, risque suicidaire notamment en phase dépressive ou mixte." }
+      { label: "L'essentiel", color: "", text: "Alternance de phases dépressives et de phases hautes (manie en Type I, hypomanie en Type II, fluctuations légères en cyclothymie)." },
+      { label: "Signes clés", color: "lbl-orange", text: "Énergie excessive, peu de sommeil sans fatigue, parole rapide, impulsivité / prises de risques." },
+      { label: "Posture PSS", color: "lbl-emerald", text: "Cadre calme, ne pas alimenter l'excitation, orienter vers un psychiatre pour stabilisation." },
+      { label: "Risque principal", color: "lbl-rose", text: "Conduites à risque et risque suicidaire (surtout en phase dépressive ou mixte)." }
     ]
   },
   {
@@ -1327,15 +1320,12 @@ const FORMATION_DISORDERS = [
     cat: "perso",
     badge: "c-personnalite",
     badgeLabel: "Personnalité",
-    title: "C.1 Trouble de la personnalité borderline (état-limite)",
+    title: "C.1 Trouble de la personnalité borderline",
     rubrics: [
-      { label: "Définition", color: "", text: "Mode durable d'instabilité des émotions, de l'image de soi, des relations interpersonnelles et d'impulsivité marquée." },
-      { label: "Causes & facteurs de risque", color: "", text: "Interaction entre vulnérabilité émotionnelle et environnements invalidants, abus, négligences ou abandons précoces." },
-      { label: "Signes cliniques", color: "lbl-orange", full: true, text: "Crainte intense du rejet ou de l'abandon, relations parfois très intenses et conflictuelles (idéalisation / dévalorisation), instabilité émotionnelle vive, sentiment chronique de vide, comportements impulsifs, automutilations ou crises suicidaires." },
-      { type: "callout", text: "Point essentiel : Une personne borderline n'est pas forcément manipulatrice, agressive ou suicidaire ; les crises doivent être prises au sérieux sans jugement ni stigmatisation." },
-      { label: "Évaluation", color: "", text: "Entretien clinique approfondi et diagnostic différentiel (notamment avec le trouble bipolaire)." },
-      { label: "Prise en charge", color: "lbl-emerald", text: "Thérapie dialectique comportementale (TDC/DBT), TCC, travail sur la régulation émotionnelle et élaboration d'un plan de crise." },
-      { label: "Complications", color: "lbl-rose", full: true, text: "Automutilations, overdoses ou gestes suicidaires répétés, conduites à risque, instabilité relationnelle et professionnelle." }
+      { label: "L'essentiel", color: "", text: "Instabilité durable des émotions, de l'image de soi et des relations." },
+      { label: "Signes clés", color: "lbl-orange", text: "Peur de l'abandon, émotions très vives, sentiment de vide, impulsivité." },
+      { label: "Posture PSS", color: "lbl-emerald", text: "Cadre stable et prévisible, empathie sans jugement, travail de régulation émotionnelle (TCD)." },
+      { label: "Risque principal", color: "lbl-rose", text: "Automutilations et crises suicidaires." }
     ]
   },
   {
@@ -1345,11 +1335,10 @@ const FORMATION_DISORDERS = [
     badgeLabel: "Dissociation",
     title: "C.2 Trouble dissociatif de l'identité (TDI)",
     rubrics: [
-      { label: "Définition", color: "", text: "Présence de deux ou plusieurs états d'identité distincts prenant alternativement le contrôle du comportement, accompagnée d'amnésies dépassant l'oubli ordinaire." },
-      { label: "Causes & facteurs de risque", color: "", text: "Traumatismes graves et répétés dans l'enfance, favorisant des mécanismes dissociatifs durables." },
-      { label: "Signes cliniques", color: "lbl-orange", text: "Alternance d'états d'identité avec perceptions, attitudes ou souvenirs propres ; amnésies récurrentes ; dépersonnalisation ou déréalisation." },
-      { label: "Évaluation & Prise en charge", color: "lbl-emerald", text: "Entretiens structurés / outils d'évaluation dissociative (ex. DES, SCID-D). Psychothérapie trauma-informée axée sur la sécurité, la stabilisation émotionnelle et la coordination interne." },
-      { label: "Complications", color: "lbl-rose", full: true, text: "Crises d'angoisse sévères, amnésies perturbantes, dépression comorbide et comportements auto-agressifs." }
+      { label: "L'essentiel", color: "", text: "Présence de plusieurs états d'identité distincts avec amnésies, souvent liée à des traumas graves précoces." },
+      { label: "Signes clés", color: "lbl-orange", text: "Changements d'états d'identité, pertes de mémoire, sentiment d'irréalité ou de détachement." },
+      { label: "Posture PSS", color: "lbl-emerald", text: "Priorité à la sécurité, l'ancrage et la stabilisation (suivi spécialisé)." },
+      { label: "Risque principal", color: "lbl-rose", text: "Crises d'angoisse sévères et comportements auto-agressifs." }
     ]
   },
   {
@@ -1357,11 +1346,11 @@ const FORMATION_DISORDERS = [
     cat: "perso",
     badge: "c-personnalite",
     badgeLabel: "Personnalité",
-    title: "C.3 Troubles de la personnalité narcissique & antisociale",
+    title: "C.3 Personnalités narcissique & antisociale",
     rubrics: [
-      { label: "Personnalité Narcissique", color: "lbl-purple", text: "Besoin important d'admiration, sentiment de grandeur ou d'importance, sensibilité à la critique ou à l'échec, difficultés d'empathie." },
-      { label: "Personnalité Antisociale", color: "lbl-orange", text: "Mépris durable des droits d'autrui et des règles sociales, impulsivité, mensonges répétés, comportements irresponsables, manque de remords." },
-      { label: "Prise en charge & Cadre", color: "lbl-emerald", full: true, text: "Cadre thérapeutique clair et ferme, limites explicites, travail sur la responsabilisation et les conséquences des actes." }
+      { label: "Narcissique", color: "lbl-purple", text: "Besoin fort d'admiration, sentiment de grandeur, faible empathie." },
+      { label: "Antisociale", color: "lbl-orange", text: "Mépris des règles et des droits d'autrui, impulsivité, manque de remords." },
+      { label: "Posture PSS", color: "lbl-emerald", full: true, text: "Cadre clair, limites fermes et responsabilisation, sans confrontation inutile." }
     ]
   },
   {
@@ -1371,11 +1360,10 @@ const FORMATION_DISORDERS = [
     badgeLabel: "Trauma",
     title: "D. Trouble de stress post-traumatique (TSPT)",
     rubrics: [
-      { label: "Définition", color: "", text: "Ensemble de réactions psychiques durables (au-delà d'un mois) survenant après une exposition à la mort, à une blessure grave ou à des violences." },
-      { label: "Causes & facteurs de risque", color: "", text: "Événement traumatique menaçant l'intégrité physique ou la vie, manque de soutien post-événement, antécédents traumatiques." },
-      { label: "Signes cliniques (4 piliers)", color: "lbl-orange", full: true, text: "1. Reviviscences : souvenirs intrusifs, cauchemars, flashbacks, réactivités aux rappels du drame.\n2. Évitement : éviter pensées, lieux, personnes ou discussions liés à l'événement.\n3. Altérations cognitives et émotionnelles : culpabilité, détachement, anhédonie, vision négative de soi ou du monde.\n4. Hyperactivation : hypervigilance, réactions de sursaut exagérées, irritabilité, troubles du sommeil." },
-      { label: "Évaluation & Prise en charge", color: "lbl-emerald", text: "Entretien clinique et échelles (ex. PCL-5). Psychothérapies centrées sur le traumatisme (TCC trauma-centrée, EMDR) et accompagnement progressif." },
-      { label: "Complications", color: "lbl-rose", text: "Dépression secondaire, risque suicidaire, isolement social, mésusage d'alcool ou de sédatifs." }
+      { label: "L'essentiel", color: "", text: "Réactions durables (> 1 mois) après un événement traumatique." },
+      { label: "Signes clés", color: "lbl-orange", text: "Flashbacks/cauchemars, évitement, culpabilité/détachement, hypervigilance et sursauts." },
+      { label: "Posture PSS", color: "lbl-emerald", text: "Sécuriser et ancrer sans forcer le récit détaillé, puis orienter vers un suivi trauma (TCC / EMDR)." },
+      { label: "Risque principal", color: "lbl-rose", text: "Dépression, isolement et addictions de soulagement." }
     ]
   },
   {
@@ -1385,14 +1373,14 @@ const FORMATION_DISORDERS = [
     badgeLabel: "Addictologie",
     title: "E. Addictions (substances & comportements)",
     rubrics: [
-      { label: "Définition", color: "", text: "Poursuite d'une consommation ou d'un comportement malgré la connaissance de ses conséquences néfastes, avec perte de contrôle." },
-      { label: "Causes & facteurs de risque", color: "", text: "Dysfonctionnement du circuit de récompense et de régulation, vulnérabilité génétique/psychologique, troubles anxieux ou dépressifs sous-jacents, disponibilité des produits, stress." },
-      { label: "Signes cliniques", color: "lbl-orange", full: true, text: "Craving (besoin irrépressible), perte de contrôle, tolérance (besoin d'augmenter les doses), syndrome de sevrage à l'arrêt, retentissement social, familial ou professionnel." },
-      { label: "Évaluation & Prise en charge", color: "lbl-emerald", text: "Entretien clinique/motivationnel, questionnaires (ex. AUDIT, CAGE, CAST) et examens médicaux/toxicologiques si indiqué. Sevrage médicalisé, traitements de substitution si pertinents, psychothérapie, groupes de soutien." },
-      { label: "Complications", color: "lbl-rose", text: "Overdoses/intoxications, sevrages compliqués, dégradation physique, précarité, conflits ou délits liés à la recherche du produit." }
+      { label: "L'essentiel", color: "", text: "Poursuite d'une consommation ou d'un comportement malgré les conséquences négatives." },
+      { label: "Signes clés", color: "lbl-orange", text: "Envie irrépressible (craving), perte de contrôle, tolérance, sevrage à l'arrêt." },
+      { label: "Posture PSS", color: "lbl-emerald", text: "Entretien motivationnel sans jugement, orientation vers sevrage médicalisé / substitution si besoin." },
+      { label: "Risque principal", color: "lbl-rose", text: "Overdose, sevrage compliqué et dégradation sociale/physique." }
     ]
   }
 ];
+
 
 const QUIZ_QUESTIONS = [
   {
@@ -1721,7 +1709,7 @@ function renderMedications() {
               <div class="methadone-col-card">
                 <strong>📈 Évolution du compteur</strong>
                 <ul>
-                  <li><strong>+1 par jour de drogue :</strong> chaque jour où le patient consomme de la drogue, le compteur augmente de 1.</li>
+                  <li><strong>+1 par jour de drogue :</strong> chaque jour où le personnage consomme de la drogue, le compteur augmente de 1.</li>
                   <li><strong>-1 par jour de sevrage propre :</strong> sans drogue de la journée avec prise de méthadone, le compteur baisse de 1 (maximum une fois par jour).</li>
                   <li><strong>La drogue est prioritaire :</strong> drogue + méthadone le même jour = journée comptée comme jour de drogue (+1, pas de baisse).</li>
                   <li><strong>L'alcool à part :</strong> aucun impact sur le compteur d'addiction et n'empêche pas la méthadone de faire effet.</li>
@@ -1731,7 +1719,7 @@ function renderMedications() {
                 <strong>⚠️ Seuil &amp; symptômes</strong>
                 <ul>
                   <li>Seuil fixé (par défaut <strong>3</strong>).</li>
-                  <li>Tant que le compteur est supérieur à ce seuil (au-dessus de 3 par défaut), le patient subit régulièrement des effets de manque/addiction : <strong>flou, chutes, étourdissements</strong>.</li>
+                  <li>Tant que le compteur est supérieur à ce seuil (au-dessus de 3 par défaut), le personnage subit régulièrement des effets de manque/addiction : <strong>flou, chutes, étourdissements</strong>.</li>
                 </ul>
               </div>
               <div class="methadone-col-card">
